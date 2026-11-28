@@ -78,7 +78,7 @@ variable "image" {
 variable "version" {
   description = "Container image tag; a released pack defaults to its own release"
   type        = string
-  default     = "v0.178.3"
+  default     = "v0.189.0"
 }
 
 variable "mode" {
