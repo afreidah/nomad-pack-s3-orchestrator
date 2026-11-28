@@ -15,5 +15,5 @@ app {
 pack {
   name        = "s3_orchestrator"
   description = "Unified S3-compatible storage across multiple backends, with quotas, replication and usage limits."
-  version     = "0.189.0"
+  version     = "0.191.0"
 }
